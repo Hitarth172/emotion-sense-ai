@@ -1,0 +1,18 @@
+# Environment
+.env
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/settings.json
+
+# Database
+*.db
+
+# Docker
+docker-compose.override.yml
